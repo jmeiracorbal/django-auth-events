@@ -1,5 +1,5 @@
 version = 1
-revision = 2
+revision = 3
 requires-python = ">=3.12"
 
 [[package]]
@@ -36,7 +36,7 @@ wheels = [
 
 [[package]]
 name = "django-auth-events"
-version = "0.1.1"
+version = "0.1.2"
 source = { editable = "." }
 dependencies = [
     { name = "django" },
@@ -54,7 +54,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "django", specifier = ">=4.2" },
-    { name = "streambus", specifier = ">=0.2.0" },
+    { name = "streambus", specifier = ">=0.3.2" },
 ]
 
 [package.metadata.requires-dev]
@@ -193,14 +193,14 @@ wheels = [
 
 [[package]]
 name = "streambus"
-version = "0.2.0"
+version = "0.3.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "redis" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/04/56/a47d943f512fa8e5e4ace1dfeb92fdb5d5a8a4b01ab24b618d8bc40dcac6/streambus-0.2.0.tar.gz", hash = "sha256:3f1860baf3364017dbaa79df47f972c9aab3a9c314936facae84bf729ccf8f52", size = 12861, upload-time = "2026-08-24T13:32:05.153Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b7/87/9dbf8a5572b320c1ff86d0f8abf03ec83da45907b4ba3e46d11807aff622/streambus-0.3.2.tar.gz", hash = "sha256:bf84f860c3dfe0fbc86eb28f09472586d0b3c5b7a1313c6dee7ebcbe888050d7", size = 15954, upload-time = "2026-11-15T01:05:19.879Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/49/72/1061ecc131d568a89dd096342a5b9bd28a967f4fe0b225b81ece7bdc5299/streambus-0.2.0-py3-none-any.whl", hash = "sha256:7309dd9bc744104246b3ad7894c694424f86a2cd9ec8908234bc9ef6a512c390", size = 8539, upload-time = "2026-08-24T13:32:03.802Z" },
+    { url = "https://files.pythonhosted.org/packages/d0/53/4be9a6377b94c79803d0a099e7567328d765cb53d354c38b4b90d508e927/streambus-0.3.2-py3-none-any.whl", hash = "sha256:b045a784f4a8b2b2855c7793b5eda851c8d0881190ff1906c9fdf4dffce530a3", size = 13666, upload-time = "2026-11-15T01:05:18.794Z" },
 ]
 
 [[package]]

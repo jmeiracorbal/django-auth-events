@@ -72,8 +72,8 @@ Publish a `SessionInvalidatedEvent` from any service to invalidate a user's acti
 ```python
 from django_auth_events import SessionInvalidatedEvent
 from streambus import EventPublisher
-from streambus.transports.redis_streams import RedisStreamsTransport
-from streambus.config import RedisConfig
+from streambus import RedisStreamsTransport
+from streambus import RedisConfig
 
 transport = RedisStreamsTransport(RedisConfig(url="redis://localhost:6379"))
 publisher = EventPublisher(stream="auth:session:events", transport=transport)

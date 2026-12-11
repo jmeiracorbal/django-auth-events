@@ -15,8 +15,8 @@ from django_auth_external import generate_token
 from django_auth_events.middleware import AuthEventsMiddleware
 from django_auth_events.management.commands.consume_auth_events import Command
 from streambus import EventListener, EventPublisher
-from streambus.config import RedisConfig
-from streambus.transports.redis_streams import RedisStreamsTransport
+from streambus import RedisConfig
+from streambus import RedisStreamsTransport
 
 from tests.fixtures import ConcreteSessionInvalidatedEvent, TOKEN_CONFIG as _TOKEN_CONFIG
 
